@@ -1,0 +1,142 @@
+Commands:
+  put KEY VALUE
+  get KEY
+  delete KEY
+  status KEY
+  quorum NR NW
+  order S1 S2 S3 S4 S5
+  gossip on|off
+  sync SOURCE PEER
+  help
+  quit
+Quote values containing spaces. Manual sync also works while gossip is paused.
+quorum> [VOTE] S1: version=0
+[VOTE] S2: version=0
+[VOTE] S3: version=0
+[WRITE ACK] S1: version=1
+[WRITE ACK] S2: version=1
+[WRITE ACK] S3: version=1
+[WRITE COMMITTED] user1={'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'} | ACKs=['S1', 'S2', 'S3']
+quorum> S1 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': False}
+S2 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': False}
+S3 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': False}
+S4 {'ok': True, 'record': None, 'gossip': False}
+S5 {'ok': True, 'record': None, 'gossip': False}
+quorum> [ORDER] ['S5', 'S4', 'S3', 'S2', 'S1']
+quorum> [VOTE] S5: version=0
+[VOTE] S4: version=0
+[VOTE] S3: version=1
+[READ] user1: 'Bob' | version=1
+quorum> [VOTE] S5: version=0
+[VOTE] S4: version=0
+[VOTE] S3: version=0
+[WRITE ACK] S5: version=1
+[WRITE ACK] S4: version=1
+[WRITE ACK] S3: version=1
+[WRITE COMMITTED] city={'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'} | ACKs=['S5', 'S4', 'S3']
+quorum> {'ok': True}
+quorum> S1 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': False}
+S2 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': False}
+S3 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': False}
+S4 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': False}
+S5 {'ok': True, 'record': None, 'gossip': False}
+quorum> S1 {'ok': True, 'record': {'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'}, 'gossip': False}
+S2 {'ok': True, 'record': None, 'gossip': False}
+S3 {'ok': True, 'record': {'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'}, 'gossip': False}
+S4 {'ok': True, 'record': {'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'}, 'gossip': False}
+S5 {'ok': True, 'record': {'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'}, 'gossip': False}
+quorum> S1: gossip=True
+S2: gossip=True
+S3: gossip=True
+S4: gossip=True
+S5: gossip=True
+quorum> S1 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': True}
+S2 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': True}
+S3 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': True}
+S4 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': True}
+S5 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': True}
+quorum> S1 {'ok': True, 'record': {'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'}, 'gossip': True}
+S2 {'ok': True, 'record': {'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'}, 'gossip': True}
+S3 {'ok': True, 'record': {'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'}, 'gossip': True}
+S4 {'ok': True, 'record': {'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'}, 'gossip': True}
+S5 {'ok': True, 'record': {'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'}, 'gossip': True}
+quorum> S1: gossip=False
+S2: gossip=False
+S3: gossip=False
+S4: gossip=False
+S5: gossip=False
+quorum> [ORDER] ['S1', 'S2', 'S3', 'S4', 'S5']
+quorum> [VOTE] S1: version=1
+[VOTE] S2: version=1
+[VOTE] S3: version=1
+[WRITE ACK] S1: version=2
+[WRITE ACK] S2: version=2
+[WRITE ACK] S3: version=2
+[WRITE COMMITTED] user1={'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'} | ACKs=['S1', 'S2', 'S3']
+quorum> S1 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': False}
+S2 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': False}
+S3 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': False}
+S4 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': False}
+S5 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': False}
+quorum> [ORDER] ['S5', 'S4', 'S3', 'S2', 'S1']
+quorum> [VOTE] S5: version=1
+[VOTE] S4: version=1
+[VOTE] S3: version=2
+[READ] user1: DELETED | version=2
+quorum> {'ok': True}
+quorum> S1 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': False}
+S2 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': False}
+S3 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': False}
+S4 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': False}
+S5 {'ok': True, 'record': {'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}, 'gossip': False}
+quorum> S1: gossip=True
+S2: gossip=True
+S3: gossip=True
+S4: gossip=True
+S5: gossip=True
+quorum> S1 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': True}
+S2 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': True}
+S3 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': True}
+S4 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': True}
+S5 {'ok': True, 'record': {'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}, 'gossip': True}
+quorum> ERROR: Require 1<=NR,NW<=5, NR+NW>5 and 2*NW>5
+quorum> [CONFIG] NR=1, NW=5
+quorum> [VOTE] S5: version=0
+[VOTE] S4: version=0
+[VOTE] S3: version=0
+[VOTE] S2: version=0
+[VOTE] S1: version=0
+[WRITE ACK] S5: version=1
+[WRITE ACK] S4: version=1
+[WRITE ACK] S3: version=1
+[WRITE ACK] S2: version=1
+[WRITE ACK] S1: version=1
+[WRITE COMMITTED] allkey={'value': 'All', 'version_number': 1, 'is_tombstone': False, 'writer': '9f7b750093f7478eb208a5487dfc7fba'} | ACKs=['S5', 'S4', 'S3', 'S2', 'S1']
+quorum> [VOTE] S5: version=1
+[READ] allkey: 'All' | version=1
+quorum> [CONFIG] NR=3, NW=3
+quorum> [ORDER] ['S1', 'S2', 'S3', 'S4', 'S5']
+quorum> [VOTE] S1: version=0
+[VOTE] S2: version=0
+[VOTE] S3: version=0
+[WRITE ACK] S1: version=1
+[WRITE ACK] S2: version=1
+[WRITE ACK] S3: version=1
+[WRITE COMMITTED] alive={'value': 'Yes', 'version_number': 1, 'is_tombstone': False, 'writer': '1b0da002ee44426c938148db96efbcf6'} | ACKs=['S1', 'S2', 'S3']
+quorum> [VOTE] S1: version=1
+[VOTE] S2: version=1
+[VOTE] S3: version=1
+[READ] alive: 'Yes' | version=1
+quorum> [VOTE] S1: version=1
+[VOTE] S2: version=1
+[VOTE] S3: unavailable: timed out
+[VOTE] S4: unavailable: timed out
+[VOTE] S5: unavailable: timed out
+ERROR: QUORUM FAILED: got 2, need 3; no STORE sent
+quorum> [VOTE] S1: version=0
+[VOTE] S2: version=0
+[VOTE] S3: unavailable: timed out
+[VOTE] S4: unavailable: timed out
+[VOTE] S5: unavailable: timed out
+ERROR: QUORUM FAILED: got 2, need 3; no STORE sent
+quorum> 

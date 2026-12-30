@@ -1,0 +1,208 @@
+[S2] LISTENING 127.0.0.1:6002 | gossip=False
+[S2] STORE ACK user1={'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}
+[S2] GOSSIP APPLY city={'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'}
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S4
+[S2] STORE ACK user1={'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S5
+[S2] STORE ACK allkey={'value': 'All', 'version_number': 1, 'is_tombstone': False, 'writer': '9f7b750093f7478eb208a5487dfc7fba'}
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S4
+[S2] PUSH-PULL with S5
+[S2] PUSH-PULL with S1
+[S2] GOSSIP S4 unavailable: timed out
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S3
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] PUSH-PULL with S1
+[S2] GOSSIP S4 unavailable: timed out
+[S2] PUSH-PULL with S3
+[S2] GOSSIP S4 unavailable: timed out
+[S2] PUSH-PULL with S3
+[S2] GOSSIP S5 unavailable: timed out
+[S2] STORE ACK alive={'value': 'Yes', 'version_number': 1, 'is_tombstone': False, 'writer': '1b0da002ee44426c938148db96efbcf6'}
+[S2] GOSSIP S4 unavailable: timed out
+[S2] PUSH-PULL with S1
+[S2] GOSSIP S5 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S1
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S3
+[S2] GOSSIP S5 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S3 unavailable: [WinError 10054] An existing connection was forcibly closed by the remote host
+[S2] GOSSIP S3 unavailable: timed out
+[S2] GOSSIP S3 unavailable: timed out
+[S2] GOSSIP S3 unavailable: timed out
+[S2] PUSH-PULL with S1
+[S2] GOSSIP S5 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S3 unavailable: timed out
+[S2] GOSSIP S5 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S3 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S3 unavailable: timed out
+[S2] GOSSIP S5 unavailable: timed out
+[S2] GOSSIP S5 unavailable: timed out
+[S2] GOSSIP S3 unavailable: timed out
+[S2] PUSH-PULL with S1
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S5 unavailable: timed out
+[S2] GOSSIP S5 unavailable: timed out
+[S2] PUSH-PULL with S1
+[S2] PUSH-PULL with S1
+[S2] GOSSIP S3 unavailable: timed out
+[S2] PUSH-PULL with S1
+[S2] GOSSIP S5 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S5 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] PUSH-PULL with S1
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S3 unavailable: timed out
+[S2] PUSH-PULL with S1
+[S2] GOSSIP S3 unavailable: timed out
+[S2] PUSH-PULL with S1
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S4 unavailable: timed out
+[S2] GOSSIP S5 unavailable: timed out

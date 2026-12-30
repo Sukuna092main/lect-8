@@ -1,0 +1,207 @@
+[S1] LISTENING 127.0.0.1:6001 | gossip=False
+[S1] STORE ACK user1={'value': 'Bob', 'version_number': 1, 'is_tombstone': False, 'writer': '55794c01966c4fada38b016211cfd575'}
+[S1] GOSSIP APPLY city={'value': 'HCM', 'version_number': 1, 'is_tombstone': False, 'writer': 'f854fb658bb642dc8d7aa56da069ad87'}
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] STORE ACK user1={'value': None, 'version_number': 2, 'is_tombstone': True, 'writer': '37611e4e690843e4a323560fb94fc550'}
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S3
+[S1] STORE ACK allkey={'value': 'All', 'version_number': 1, 'is_tombstone': False, 'writer': '9f7b750093f7478eb208a5487dfc7fba'}
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S4
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S5
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S3
+[S1] GOSSIP S4 unavailable: timed out
+[S1] GOSSIP S4 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] PUSH-PULL with S3
+[S1] GOSSIP S5 unavailable: timed out
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S3
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S4 unavailable: timed out
+[S1] STORE ACK alive={'value': 'Yes', 'version_number': 1, 'is_tombstone': False, 'writer': '1b0da002ee44426c938148db96efbcf6'}
+[S1] GOSSIP S4 unavailable: timed out
+[S1] PUSH-PULL with S3
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] PUSH-PULL with S2
+[S1] GOSSIP S5 unavailable: timed out
+[S1] PUSH-PULL with S3
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S4 unavailable: timed out
+[S1] PUSH-PULL with S2
+[S1] PUSH-PULL with S3
+[S1] GOSSIP S5 unavailable: timed out
+[S1] PUSH-PULL with S2
+[S1] GOSSIP S5 unavailable: timed out
+[S1] PUSH-PULL with S3
+[S1] PUSH-PULL with S2
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S4 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S3 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S4 unavailable: timed out
+[S1] PUSH-PULL with S2
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S4 unavailable: timed out
+[S1] GOSSIP S3 unavailable: timed out
+[S1] GOSSIP S3 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S4 unavailable: timed out
+[S1] GOSSIP S4 unavailable: timed out
+[S1] PUSH-PULL with S2
+[S1] GOSSIP S3 unavailable: timed out
+[S1] PUSH-PULL with S2
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S3 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] GOSSIP S3 unavailable: timed out
+[S1] GOSSIP S3 unavailable: timed out
+[S1] GOSSIP S3 unavailable: timed out
+[S1] GOSSIP S5 unavailable: timed out
+[S1] PUSH-PULL with S2
+[S1] GOSSIP S5 unavailable: timed out
